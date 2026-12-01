@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Portion Society — Gizlilik Politikası</title>
+<style>
+body{font-family:system-ui,-apple-system,Segoe UI,Roboto,sans-serif;max-width:720px;margin:40px auto;padding:0 20px;line-height:1.6;color:#1c1a16;background:#f6f0e6}
+h1,h2{font-family:Georgia,serif;letter-spacing:-.02em}
+h1{font-size:34px;margin-bottom:4px}
+small{color:#6f7168}
+a{color:#3e6b4f}
+</style>
+</head>
+<body>
+<h1>Portion Society — Gizlilik Politikası</h1>
+<p><small>Son güncelleme: 29 Kasım 2026</small></p>
+
+<p>Portion Society, Türk mutfağına odaklı bir kalori günlüğüdür. Hesap açman gerekmez; günlük kayıtların varsayılan olarak cihazında tutulur.</p>
+
+<h2>1. Cihazda tutulan veriler</h2>
+<p>Yemek kayıtları, su, kilo, ruh hali, favoriler, plan ve ayarlar cihazındaki yerel depolama alanında saklanır. Bu veriler Portion Society sunucularına gönderilmez. JSON/CSV dışa aktarma ile kendi yedeğini alabilirsin.</p>
+
+<h2>2. Katalog ve AI isteği</h2>
+<p>Uygulama açılışta yemek kataloğunu Supabase üzerinden yenileyebilir. Bu istek yalnızca herkese açık katalog verisini okur; günlük kayıtlarını, kilo/su verilerini veya fotoğraflarını göndermez. AI fotoğraf tahmininde, cihaz başına rastgele üretilen bir kurulum kimliği yalnızca günlük kota için Supabase'e gönderilir; kimliğin kendisi kişisel veri değildir. Sunucu günlükleri barındırma sağlayıcısı tarafından teknik olarak işlenebilir.</p>
+
+<h2>3. Fotoğraf ve ses</h2>
+<p>Fotoğraf tahmini varsayılan olarak kapalıdır; ilk kullanımda açık onay istenir. Onay verdiğinde fotoğraf, yalnızca tek seferlik tahmin için Supabase üzerinden Google Gemini API'ye gönderilir. Fotoğraf uygulama sunucularında veya bir depolama kovasında saklanmaz; yanıt üretildikten sonra istek belleği serbest bırakılır. Google'ın API veri işleme koşulları Google AI Studio/Gemini politikalarına tabidir. Onayı Ayarlar > Veri bölümünden istediğin an kapatabilirsin. Sesli giriş, cihazın konuşma tanıma özelliğini kullanır; ses kaydı uygulama sunucusuna gönderilmez.</p>
+
+<h2>4. Reklam ve takip</h2>
+<p>Portion Society reklam göstermez, reklam kimliği kullanmaz ve uygulamalar arası takip yapmaz.</p>
+
+<h2>5. Verilerini silme</h2>
+<p>Ayarlar → Veri → “Tüm verileri sil” ile cihazdaki tüm Portion Society verilerini silebilirsin. Uygulamayı kaldırmak da yerel verileri siler.</p>
+
+<h2>6. Çocuklar ve sağlık</h2>
+<p>Portion Society 18 yaş altı kullanıcılar için kalori açığı önermez. Uygulama tıbbi cihaz değildir; tanı, tedavi veya garanti amaçlı değildir. Sağlık kararları için hekimine veya diyetisyenine danış.</p>
+
+<h2>7. İletişim</h2>
+<p>Gizlilik soruları için: <a href="mailto:support@portionsociety.app">support@portionsociety.app</a></p>
+</body>
+</html>

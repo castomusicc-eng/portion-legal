@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Portion Society ? Destek</title>
+<style>
+  body{margin:0;min-height:100vh;display:flex;align-items:center;justify-content:center;background:#F4F1E9;color:#141613;font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+  .box{max-width:520px;padding:36px 28px;text-align:center}
+  .mark{width:48px;height:48px;margin:0 auto 18px;border-radius:4px;background:#D8F36B;display:flex;align-items:center;justify-content:center;font-weight:900;letter-spacing:-1px}
+  h1{font-size:24px;margin:0 0 8px;letter-spacing:-.5px}
+  p{color:#6F7168;margin:0 0 22px;font-size:14px;line-height:1.5}
+  a.btn{display:block;padding:14px 18px;margin:8px 0;background:#141613;color:#fff;text-decoration:none;border-radius:4px;font-weight:700}
+  a.alt{background:transparent;color:#141613;border:1px solid #E5E1D6}
+</style>
+</head>
+<body>
+<div class="box">
+  <div class="mark">PS</div>
+  <h1>Destek</h1>
+  <p>Dil se?imi otomatik yap?l?yor. Dilersen a?a??dan se?.</p>
+  <a class="btn" href="support-tr.html">T?rk?e</a>
+  <a class="btn alt" href="support-en.html">English</a>
+</div>
+<script>
+  var lang = (navigator.language || 'en').toLowerCase();
+  location.replace(lang.indexOf('tr') === 0 ? 'support-tr.html' : 'support-en.html');
+</script>
+</body>
+</html>
